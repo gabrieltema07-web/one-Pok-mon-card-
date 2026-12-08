@@ -1,0 +1,6 @@
+{
+  "name": "MonUNO",
+  "description": "Juego de cartas UNO al estilo batalla de monstruos elementales con entrenadores rivales, poderes especiales y torneo de liga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MonUNO</string>
+    <string name="subtitle_home">DUELOS ELEMENTALES DE CARTAS</string>
+    <string name="mode_duel_title">Duelo 1 vs 1</string>
+    <string name="mode_duel_desc">Enfrenta cara a cara a un Entrenador Elemental.</string>
+    <string name="mode_battle_royale_title">Batalla de 4 Entrenadores</string>
+    <string name="mode_battle_royale_desc">Mesa clásica de 4 jugadores con caos elemental.</string>
+    <string name="mode_league_title">Liga MonUNO</string>
+    <string name="mode_league_desc">Supera 3 combates seguidos y gana las 3 Medallas.</string>
+    <string name="btn_rules">Pokédex de Reglas</string>
+    <string name="btn_uno">¡UNO!</string>
+    <string name="btn_draw">Robar</string>
+    <string name="btn_rematch">Revancha</string>
+    <string name="btn_next_rival">Siguiente Rival</string>
+    <string name="btn_back_menu">Volver al Menú</string>
+    <string name="btn_exit_battle">Salir</string>
+    <string name="active_element">Elemento Activo</string>
+    <string name="choose_element">Elige el Elemento</string>
+    <string name="cd_deck">Mazo para robar carta</string>
+    <string name="cd_discard">Carta superior del descarte</string>
+    <string name="cd_sound_toggle">Alternar efectos de sonido</string>
+    <string name="cd_rules">Abrir reglas del juego</string>
+    <string name="cd_uno_button">Gritar UNO</string>
+</resources>
